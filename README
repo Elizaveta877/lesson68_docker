@@ -1,0 +1,17 @@
+# Fullstack Lesson 68: Dockerization of Express & MongoDB App
+
+Цей проект демонструє контейнеризацію Node.js (Express) додатка та бази даних MongoDB за допомогою Docker та Docker Compose.
+
+## 🚀 Інструкція з розгортання
+
+Для запуску проекту у вас має бути встановлений **Docker Desktop**.
+
+1. **Клонуйте репозиторій:**
+   ```bash
+   git clone <посилання_на_твій_репозиторій>
+   cd lesson68
+   Запустіть контейнери:
+   docker compose up --build
+   Перевірка роботи:
+Після успішного запуску сервер буде доступний за адресою:
+http://localhost:3000
